@@ -1,0 +1,2465 @@
+<html>
+
+<head>
+<meta http-equiv=Content-Type content="text/html; charset=windows-1252">
+<meta name=Generator content="Microsoft Word 15 (filtered)">
+<style>
+<!--
+ /* Font Definitions */
+ @font-face
+	{font-family:"Cambria Math";
+	panose-1:2 4 5 3 5 4 6 3 2 4;}
+@font-face
+	{font-family:Aptos;
+	panose-1:2 11 0 4 2 2 2 2 2 4;}
+@font-face
+	{font-family:"Segoe UI Emoji";
+	panose-1:2 11 5 2 4 2 4 2 2 3;}
+ /* Style Definitions */
+ p.MsoNormal, li.MsoNormal, div.MsoNormal
+	{margin-top:0cm;
+	margin-right:0cm;
+	margin-bottom:8.0pt;
+	margin-left:0cm;
+	line-height:115%;
+	font-size:12.0pt;
+	font-family:"Aptos",sans-serif;}
+.MsoChpDefault
+	{font-family:"Aptos",sans-serif;}
+.MsoPapDefault
+	{margin-bottom:8.0pt;
+	line-height:115%;}
+@page WordSection1
+	{size:595.3pt 841.9pt;
+	margin:72.0pt 72.0pt 72.0pt 72.0pt;}
+div.WordSection1
+	{page:WordSection1;}
+-->
+</style>
+
+</head>
+
+<body lang=EN-IN style='word-wrap:break-word'>
+
+<div class=WordSection1>
+
+<p class=MsoNormal>&lt;!DOCTYPE html&gt;</p>
+
+<p class=MsoNormal>&lt;html lang=&quot;en&quot;&gt;</p>
+
+<p class=MsoNormal>&lt;head&gt;</p>
+
+<p class=MsoNormal>  &lt;meta charset=&quot;UTF-8&quot; /&gt;</p>
+
+<p class=MsoNormal>  &lt;meta name=&quot;viewport&quot;
+content=&quot;width=device-width, initial-scale=1.0&quot; /&gt;</p>
+
+<p class=MsoNormal>  &lt;title&gt;Ziba Gold and Diamonds — Leave Management
+Portal&lt;/title&gt;</p>
+
+<p class=MsoNormal>  &lt;style&gt;</p>
+
+<p class=MsoNormal>    :root {</p>
+
+<p class=MsoNormal>      --bg: #faf7f2;</p>
+
+<p class=MsoNormal>      --card: #ffffff;</p>
+
+<p class=MsoNormal>      --ink: #1e1b18;</p>
+
+<p class=MsoNormal>      --muted: #6b6257;</p>
+
+<p class=MsoNormal>      --gold: #a67c2e;</p>
+
+<p class=MsoNormal>      --gold-dark: #7d5b1b;</p>
+
+<p class=MsoNormal>      --gold-soft: #f5ebd6;</p>
+
+<p class=MsoNormal>      --border: #e6dfd3;</p>
+
+<p class=MsoNormal>      --ok-bg: #e7f6ec;</p>
+
+<p class=MsoNormal>      --ok-text: #166534;</p>
+
+<p class=MsoNormal>      --warn-bg: #fef6e4;</p>
+
+<p class=MsoNormal>      --warn-text: #92400e;</p>
+
+<p class=MsoNormal>      --bad-bg: #fdecec;</p>
+
+<p class=MsoNormal>      --bad-text: #991b1b;</p>
+
+<p class=MsoNormal>    }</p>
+
+<p class=MsoNormal>&nbsp;</p>
+
+<p class=MsoNormal>    * { box-sizing: border-box; margin: 0; padding: 0; }</p>
+
+<p class=MsoNormal>&nbsp;</p>
+
+<p class=MsoNormal>    body {</p>
+
+<p class=MsoNormal>      font-family: system-ui, -apple-system, Segoe UI,
+Roboto, sans-serif;</p>
+
+<p class=MsoNormal>      background: var(--bg);</p>
+
+<p class=MsoNormal>      color: var(--ink);</p>
+
+<p class=MsoNormal>      line-height: 1.5;</p>
+
+<p class=MsoNormal>    }</p>
+
+<p class=MsoNormal>&nbsp;</p>
+
+<p class=MsoNormal>    header {</p>
+
+<p class=MsoNormal>      background: linear-gradient(135deg, #1e1914 0%,
+#3a2d1b 100%);</p>
+
+<p class=MsoNormal>      color: #fff;</p>
+
+<p class=MsoNormal>      padding: 18px 24px;</p>
+
+<p class=MsoNormal>      border-bottom: 3px solid var(--gold);</p>
+
+<p class=MsoNormal>      display: flex;</p>
+
+<p class=MsoNormal>      flex-wrap: wrap;</p>
+
+<p class=MsoNormal>      align-items: center;</p>
+
+<p class=MsoNormal>      justify-content: space-between;</p>
+
+<p class=MsoNormal>      gap: 16px;</p>
+
+<p class=MsoNormal>    }</p>
+
+<p class=MsoNormal>&nbsp;</p>
+
+<p class=MsoNormal>    .brand h1 {</p>
+
+<p class=MsoNormal>      font-size: 1.25rem;</p>
+
+<p class=MsoNormal>      letter-spacing: 0.04em;</p>
+
+<p class=MsoNormal>      color: #f7dfaa;</p>
+
+<p class=MsoNormal>    }</p>
+
+<p class=MsoNormal>&nbsp;</p>
+
+<p class=MsoNormal>    .brand p {</p>
+
+<p class=MsoNormal>      font-size: 0.82rem;</p>
+
+<p class=MsoNormal>      color: #d6cbb8;</p>
+
+<p class=MsoNormal>    }</p>
+
+<p class=MsoNormal>&nbsp;</p>
+
+<p class=MsoNormal>    .nav-tabs {</p>
+
+<p class=MsoNormal>      display: flex;</p>
+
+<p class=MsoNormal>      gap: 8px;</p>
+
+<p class=MsoNormal>      flex-wrap: wrap;</p>
+
+<p class=MsoNormal>    }</p>
+
+<p class=MsoNormal>&nbsp;</p>
+
+<p class=MsoNormal>    .tab-btn {</p>
+
+<p class=MsoNormal>      background: rgba(255, 255, 255, 0.08);</p>
+
+<p class=MsoNormal>      color: #f4ece0;</p>
+
+<p class=MsoNormal>      border: 1px solid rgba(255, 255, 255, 0.18);</p>
+
+<p class=MsoNormal>      padding: 8px 14px;</p>
+
+<p class=MsoNormal>      border-radius: 8px;</p>
+
+<p class=MsoNormal>      cursor: pointer;</p>
+
+<p class=MsoNormal>      font-size: 0.9rem;</p>
+
+<p class=MsoNormal>      font-weight: 500;</p>
+
+<p class=MsoNormal>      transition: 0.15s ease;</p>
+
+<p class=MsoNormal>    }</p>
+
+<p class=MsoNormal>&nbsp;</p>
+
+<p class=MsoNormal>    .tab-btn:hover { background: rgba(255, 255, 255, 0.16);
+}</p>
+
+<p class=MsoNormal>    .tab-btn.active {</p>
+
+<p class=MsoNormal>      background: var(--gold);</p>
+
+<p class=MsoNormal>      border-color: var(--gold);</p>
+
+<p class=MsoNormal>      color: #fff;</p>
+
+<p class=MsoNormal>    }</p>
+
+<p class=MsoNormal>&nbsp;</p>
+
+<p class=MsoNormal>    .lock-badge {</p>
+
+<p class=MsoNormal>      font-size: 0.75rem;</p>
+
+<p class=MsoNormal>      opacity: 0.9;</p>
+
+<p class=MsoNormal>      margin-left: 4px;</p>
+
+<p class=MsoNormal>    }</p>
+
+<p class=MsoNormal>&nbsp;</p>
+
+<p class=MsoNormal>    .container {</p>
+
+<p class=MsoNormal>      max-width: 1160px;</p>
+
+<p class=MsoNormal>      margin: 24px auto;</p>
+
+<p class=MsoNormal>      padding: 0 18px 48px;</p>
+
+<p class=MsoNormal>    }</p>
+
+<p class=MsoNormal>&nbsp;</p>
+
+<p class=MsoNormal>    .grid-2 {</p>
+
+<p class=MsoNormal>      display: grid;</p>
+
+<p class=MsoNormal>      grid-template-columns: repeat(auto-fit, minmax(320px,
+1fr));</p>
+
+<p class=MsoNormal>      gap: 20px;</p>
+
+<p class=MsoNormal>    }</p>
+
+<p class=MsoNormal>&nbsp;</p>
+
+<p class=MsoNormal>    .stats-grid {</p>
+
+<p class=MsoNormal>      display: grid;</p>
+
+<p class=MsoNormal>      grid-template-columns: repeat(auto-fit, minmax(180px,
+1fr));</p>
+
+<p class=MsoNormal>      gap: 14px;</p>
+
+<p class=MsoNormal>      margin-bottom: 20px;</p>
+
+<p class=MsoNormal>    }</p>
+
+<p class=MsoNormal>&nbsp;</p>
+
+<p class=MsoNormal>    .card {</p>
+
+<p class=MsoNormal>      background: var(--card);</p>
+
+<p class=MsoNormal>      border: 1px solid var(--border);</p>
+
+<p class=MsoNormal>      border-radius: 12px;</p>
+
+<p class=MsoNormal>      padding: 20px;</p>
+
+<p class=MsoNormal>      box-shadow: 0 2px 8px rgba(30, 27, 24, 0.04);</p>
+
+<p class=MsoNormal>    }</p>
+
+<p class=MsoNormal>&nbsp;</p>
+
+<p class=MsoNormal>    .card h2 {</p>
+
+<p class=MsoNormal>      font-size: 1.05rem;</p>
+
+<p class=MsoNormal>      margin-bottom: 14px;</p>
+
+<p class=MsoNormal>      color: var(--gold-dark);</p>
+
+<p class=MsoNormal>      border-bottom: 1px solid var(--border);</p>
+
+<p class=MsoNormal>      padding-bottom: 8px;</p>
+
+<p class=MsoNormal>    }</p>
+
+<p class=MsoNormal>&nbsp;</p>
+
+<p class=MsoNormal>    .stat-box {</p>
+
+<p class=MsoNormal>      background: var(--card);</p>
+
+<p class=MsoNormal>      border: 1px solid var(--border);</p>
+
+<p class=MsoNormal>      border-radius: 10px;</p>
+
+<p class=MsoNormal>      padding: 14px;</p>
+
+<p class=MsoNormal>    }</p>
+
+<p class=MsoNormal>&nbsp;</p>
+
+<p class=MsoNormal>    .stat-label {</p>
+
+<p class=MsoNormal>      font-size: 0.78rem;</p>
+
+<p class=MsoNormal>      color: var(--muted);</p>
+
+<p class=MsoNormal>      text-transform: uppercase;</p>
+
+<p class=MsoNormal>      letter-spacing: 0.03em;</p>
+
+<p class=MsoNormal>    }</p>
+
+<p class=MsoNormal>&nbsp;</p>
+
+<p class=MsoNormal>    .stat-value {</p>
+
+<p class=MsoNormal>      font-size: 1.5rem;</p>
+
+<p class=MsoNormal>      font-weight: 700;</p>
+
+<p class=MsoNormal>      margin-top: 4px;</p>
+
+<p class=MsoNormal>      color: var(--ink);</p>
+
+<p class=MsoNormal>    }</p>
+
+<p class=MsoNormal>&nbsp;</p>
+
+<p class=MsoNormal>    .form-group { margin-bottom: 12px; }</p>
+
+<p class=MsoNormal>&nbsp;</p>
+
+<p class=MsoNormal>    label {</p>
+
+<p class=MsoNormal>      display: block;</p>
+
+<p class=MsoNormal>      font-size: 0.85rem;</p>
+
+<p class=MsoNormal>      font-weight: 600;</p>
+
+<p class=MsoNormal>      margin-bottom: 4px;</p>
+
+<p class=MsoNormal>      color: #3a332b;</p>
+
+<p class=MsoNormal>    }</p>
+
+<p class=MsoNormal>&nbsp;</p>
+
+<p class=MsoNormal>    input, select, textarea {</p>
+
+<p class=MsoNormal>      width: 100%;</p>
+
+<p class=MsoNormal>      padding: 9px 11px;</p>
+
+<p class=MsoNormal>      border: 1px solid #d5cbb9;</p>
+
+<p class=MsoNormal>      border-radius: 8px;</p>
+
+<p class=MsoNormal>      font-size: 0.92rem;</p>
+
+<p class=MsoNormal>      background: #fff;</p>
+
+<p class=MsoNormal>      color: var(--ink);</p>
+
+<p class=MsoNormal>    }</p>
+
+<p class=MsoNormal>&nbsp;</p>
+
+<p class=MsoNormal>    input:focus, select:focus, textarea:focus {</p>
+
+<p class=MsoNormal>      outline: 2px solid rgba(166, 124, 46, 0.35);</p>
+
+<p class=MsoNormal>      border-color: var(--gold);</p>
+
+<p class=MsoNormal>    }</p>
+
+<p class=MsoNormal>&nbsp;</p>
+
+<p class=MsoNormal>    .mini-input {</p>
+
+<p class=MsoNormal>      width: 68px;</p>
+
+<p class=MsoNormal>      padding: 5px 8px;</p>
+
+<p class=MsoNormal>      font-size: 0.85rem;</p>
+
+<p class=MsoNormal>    }</p>
+
+<p class=MsoNormal>&nbsp;</p>
+
+<p class=MsoNormal>    .btn {</p>
+
+<p class=MsoNormal>      display: inline-flex;</p>
+
+<p class=MsoNormal>      align-items: center;</p>
+
+<p class=MsoNormal>      justify-content: center;</p>
+
+<p class=MsoNormal>      gap: 6px;</p>
+
+<p class=MsoNormal>      padding: 9px 14px;</p>
+
+<p class=MsoNormal>      border-radius: 8px;</p>
+
+<p class=MsoNormal>      border: none;</p>
+
+<p class=MsoNormal>      font-size: 0.88rem;</p>
+
+<p class=MsoNormal>      font-weight: 600;</p>
+
+<p class=MsoNormal>      cursor: pointer;</p>
+
+<p class=MsoNormal>      transition: 0.15s ease;</p>
+
+<p class=MsoNormal>    }</p>
+
+<p class=MsoNormal>&nbsp;</p>
+
+<p class=MsoNormal>    .btn-sm {</p>
+
+<p class=MsoNormal>      padding: 5px 10px;</p>
+
+<p class=MsoNormal>      font-size: 0.8rem;</p>
+
+<p class=MsoNormal>    }</p>
+
+<p class=MsoNormal>&nbsp;</p>
+
+<p class=MsoNormal>    .btn-primary {</p>
+
+<p class=MsoNormal>      background: var(--gold);</p>
+
+<p class=MsoNormal>      color: #fff;</p>
+
+<p class=MsoNormal>    }</p>
+
+<p class=MsoNormal>    .btn-primary:hover { background: var(--gold-dark); }</p>
+
+<p class=MsoNormal>&nbsp;</p>
+
+<p class=MsoNormal>    .btn-secondary {</p>
+
+<p class=MsoNormal>      background: #efe9de;</p>
+
+<p class=MsoNormal>      color: var(--ink);</p>
+
+<p class=MsoNormal>    }</p>
+
+<p class=MsoNormal>    .btn-secondary:hover { background: #e3dac9; }</p>
+
+<p class=MsoNormal>&nbsp;</p>
+
+<p class=MsoNormal>    .btn-approve {</p>
+
+<p class=MsoNormal>      background: var(--ok-bg);</p>
+
+<p class=MsoNormal>      color: var(--ok-text);</p>
+
+<p class=MsoNormal>      border: 1px solid #bbf7d0;</p>
+
+<p class=MsoNormal>      padding: 6px 10px;</p>
+
+<p class=MsoNormal>      font-size: 0.8rem;</p>
+
+<p class=MsoNormal>    }</p>
+
+<p class=MsoNormal>    .btn-approve:hover { background: #dcfce7; }</p>
+
+<p class=MsoNormal>&nbsp;</p>
+
+<p class=MsoNormal>    .btn-reject {</p>
+
+<p class=MsoNormal>      background: var(--bad-bg);</p>
+
+<p class=MsoNormal>      color: var(--bad-text);</p>
+
+<p class=MsoNormal>      border: 1px solid #fecaca;</p>
+
+<p class=MsoNormal>      padding: 6px 10px;</p>
+
+<p class=MsoNormal>      font-size: 0.8rem;</p>
+
+<p class=MsoNormal>    }</p>
+
+<p class=MsoNormal>    .btn-reject:hover { background: #fee2e2; }</p>
+
+<p class=MsoNormal>&nbsp;</p>
+
+<p class=MsoNormal>    .table-wrap {</p>
+
+<p class=MsoNormal>      overflow-x: auto;</p>
+
+<p class=MsoNormal>      margin-top: 12px;</p>
+
+<p class=MsoNormal>    }</p>
+
+<p class=MsoNormal>&nbsp;</p>
+
+<p class=MsoNormal>    table {</p>
+
+<p class=MsoNormal>      width: 100%;</p>
+
+<p class=MsoNormal>      border-collapse: collapse;</p>
+
+<p class=MsoNormal>      font-size: 0.88rem;</p>
+
+<p class=MsoNormal>    }</p>
+
+<p class=MsoNormal>&nbsp;</p>
+
+<p class=MsoNormal>    th, td {</p>
+
+<p class=MsoNormal>      padding: 10px 10px;</p>
+
+<p class=MsoNormal>      text-align: left;</p>
+
+<p class=MsoNormal>      border-bottom: 1px solid var(--border);</p>
+
+<p class=MsoNormal>      vertical-align: middle;</p>
+
+<p class=MsoNormal>    }</p>
+
+<p class=MsoNormal>&nbsp;</p>
+
+<p class=MsoNormal>    th {</p>
+
+<p class=MsoNormal>      background: #f8f4ec;</p>
+
+<p class=MsoNormal>      font-weight: 600;</p>
+
+<p class=MsoNormal>      color: #4a4136;</p>
+
+<p class=MsoNormal>      font-size: 0.8rem;</p>
+
+<p class=MsoNormal>      text-transform: uppercase;</p>
+
+<p class=MsoNormal>    }</p>
+
+<p class=MsoNormal>&nbsp;</p>
+
+<p class=MsoNormal>    .badge {</p>
+
+<p class=MsoNormal>      display: inline-block;</p>
+
+<p class=MsoNormal>      padding: 3px 8px;</p>
+
+<p class=MsoNormal>      border-radius: 999px;</p>
+
+<p class=MsoNormal>      font-size: 0.76rem;</p>
+
+<p class=MsoNormal>      font-weight: 600;</p>
+
+<p class=MsoNormal>    }</p>
+
+<p class=MsoNormal>&nbsp;</p>
+
+<p class=MsoNormal>    .badge-Pending { background: var(--warn-bg); color:
+var(--warn-text); }</p>
+
+<p class=MsoNormal>    .badge-Approved { background: var(--ok-bg); color:
+var(--ok-text); }</p>
+
+<p class=MsoNormal>    .badge-Rejected { background: var(--bad-bg); color:
+var(--bad-text); }</p>
+
+<p class=MsoNormal>&nbsp;</p>
+
+<p class=MsoNormal>    .alert {</p>
+
+<p class=MsoNormal>      padding: 10px 14px;</p>
+
+<p class=MsoNormal>      border-radius: 8px;</p>
+
+<p class=MsoNormal>      font-size: 0.88rem;</p>
+
+<p class=MsoNormal>      margin-bottom: 12px;</p>
+
+<p class=MsoNormal>    }</p>
+
+<p class=MsoNormal>    .alert-error { background: var(--bad-bg); color:
+var(--bad-text); }</p>
+
+<p class=MsoNormal>    .alert-success { background: var(--ok-bg); color:
+var(--ok-text); }</p>
+
+<p class=MsoNormal>&nbsp;</p>
+
+<p class=MsoNormal>    .toolbar {</p>
+
+<p class=MsoNormal>      display: flex;</p>
+
+<p class=MsoNormal>      flex-wrap: wrap;</p>
+
+<p class=MsoNormal>      gap: 10px;</p>
+
+<p class=MsoNormal>      align-items: center;</p>
+
+<p class=MsoNormal>      justify-content: space-between;</p>
+
+<p class=MsoNormal>      margin-bottom: 12px;</p>
+
+<p class=MsoNormal>    }</p>
+
+<p class=MsoNormal>&nbsp;</p>
+
+<p class=MsoNormal>    .toolbar-left, .toolbar-right {</p>
+
+<p class=MsoNormal>      display: flex;</p>
+
+<p class=MsoNormal>      flex-wrap: wrap;</p>
+
+<p class=MsoNormal>      gap: 8px;</p>
+
+<p class=MsoNormal>      align-items: center;</p>
+
+<p class=MsoNormal>    }</p>
+
+<p class=MsoNormal>&nbsp;</p>
+
+<p class=MsoNormal>    .toolbar-left select, .toolbar-left input {</p>
+
+<p class=MsoNormal>      width: auto;</p>
+
+<p class=MsoNormal>      min-width: 150px;</p>
+
+<p class=MsoNormal>    }</p>
+
+<p class=MsoNormal>&nbsp;</p>
+
+<p class=MsoNormal>    .inline-form {</p>
+
+<p class=MsoNormal>      display: grid;</p>
+
+<p class=MsoNormal>      grid-template-columns: repeat(auto-fit, minmax(200px,
+1fr));</p>
+
+<p class=MsoNormal>      gap: 12px;</p>
+
+<p class=MsoNormal>      align-items: end;</p>
+
+<p class=MsoNormal>    }</p>
+
+<p class=MsoNormal>&nbsp;</p>
+
+<p class=MsoNormal>    .inline-form .form-group { margin-bottom: 0; }</p>
+
+<p class=MsoNormal>&nbsp;</p>
+
+<p class=MsoNormal>    .action-group {</p>
+
+<p class=MsoNormal>      display: flex;</p>
+
+<p class=MsoNormal>      gap: 6px;</p>
+
+<p class=MsoNormal>      flex-wrap: wrap;</p>
+
+<p class=MsoNormal>    }</p>
+
+<p class=MsoNormal>&nbsp;</p>
+
+<p class=MsoNormal>    .lock-box {</p>
+
+<p class=MsoNormal>      max-width: 420px;</p>
+
+<p class=MsoNormal>      margin: 40px auto;</p>
+
+<p class=MsoNormal>    }</p>
+
+<p class=MsoNormal>&nbsp;</p>
+
+<p class=MsoNormal>    .hint {</p>
+
+<p class=MsoNormal>      font-size: 0.8rem;</p>
+
+<p class=MsoNormal>      color: var(--muted);</p>
+
+<p class=MsoNormal>      margin-top: 8px;</p>
+
+<p class=MsoNormal>    }</p>
+
+<p class=MsoNormal>&nbsp;</p>
+
+<p class=MsoNormal>    .hidden { display: none; }</p>
+
+<p class=MsoNormal>  &lt;/style&gt;</p>
+
+<p class=MsoNormal>&lt;/head&gt;</p>
+
+<p class=MsoNormal>&lt;body&gt;</p>
+
+<p class=MsoNormal>  &lt;header&gt;</p>
+
+<p class=MsoNormal>    &lt;div class=&quot;brand&quot;&gt;</p>
+
+<p class=MsoNormal>      &lt;h1&gt;ZIBA GOLD AND DIAMONDS&lt;/h1&gt;</p>
+
+<p class=MsoNormal>      &lt;p&gt;Leave Management Workspace — Showroom Sales
+&amp;amp; Marketing&lt;/p&gt;</p>
+
+<p class=MsoNormal>    &lt;/div&gt;</p>
+
+<p class=MsoNormal>    &lt;nav class=&quot;nav-tabs&quot;&gt;</p>
+
+<p class=MsoNormal>      &lt;button class=&quot;tab-btn active&quot;
+data-view=&quot;staff&quot; onclick=&quot;switchTab('staff')&quot;&gt;</p>
+
+<p class=MsoNormal>        Staff Leave Portal</p>
+
+<p class=MsoNormal>      &lt;/button&gt;</p>
+
+<p class=MsoNormal>      &lt;button class=&quot;tab-btn&quot;
+data-view=&quot;management&quot;
+onclick=&quot;switchTab('management')&quot;&gt;</p>
+
+<p class=MsoNormal>        HR &amp;amp; Manager Portal &lt;span
+id=&quot;navLockIcon&quot; class=&quot;lock-badge&quot;&gt;<span
+style='font-family:"Segoe UI Emoji",sans-serif'>&#128274;</span>&lt;/span&gt;</p>
+
+<p class=MsoNormal>      &lt;/button&gt;</p>
+
+<p class=MsoNormal>    &lt;/nav&gt;</p>
+
+<p class=MsoNormal>  &lt;/header&gt;</p>
+
+<p class=MsoNormal>&nbsp;</p>
+
+<p class=MsoNormal>  &lt;main class=&quot;container&quot;&gt;</p>
+
+<p class=MsoNormal>    &lt;!-- STAFF VIEW --&gt;</p>
+
+<p class=MsoNormal>    &lt;section id=&quot;staffView&quot;&gt;</p>
+
+<p class=MsoNormal>      &lt;div class=&quot;grid-2&quot;&gt;</p>
+
+<p class=MsoNormal>        &lt;div class=&quot;card&quot;&gt;</p>
+
+<p class=MsoNormal>          &lt;h2&gt;Apply for Leave&lt;/h2&gt;</p>
+
+<p class=MsoNormal>          &lt;div id=&quot;staffMsg&quot;&gt;&lt;/div&gt;</p>
+
+<p class=MsoNormal>          &lt;form id=&quot;leaveForm&quot;
+onsubmit=&quot;submitLeave(event)&quot;&gt;</p>
+
+<p class=MsoNormal>            &lt;div class=&quot;form-group&quot;&gt;</p>
+
+<p class=MsoNormal>              &lt;label
+for=&quot;staffName&quot;&gt;Employee Name&lt;/label&gt;</p>
+
+<p class=MsoNormal>              &lt;select id=&quot;staffName&quot; required
+onchange=&quot;renderStaffBalance()&quot;&gt;&lt;/select&gt;</p>
+
+<p class=MsoNormal>            &lt;/div&gt;</p>
+
+<p class=MsoNormal>&nbsp;</p>
+
+<p class=MsoNormal>            &lt;div class=&quot;form-group&quot;&gt;</p>
+
+<p class=MsoNormal>              &lt;label
+for=&quot;staffDept&quot;&gt;Department&lt;/label&gt;</p>
+
+<p class=MsoNormal>              &lt;select id=&quot;staffDept&quot;
+required&gt;</p>
+
+<p class=MsoNormal>                &lt;option value=&quot;Showroom
+Sales&quot;&gt;Showroom Sales&lt;/option&gt;</p>
+
+<p class=MsoNormal>                &lt;option
+value=&quot;Marketing&quot;&gt;Marketing&lt;/option&gt;</p>
+
+<p class=MsoNormal>              &lt;/select&gt;</p>
+
+<p class=MsoNormal>            &lt;/div&gt;</p>
+
+<p class=MsoNormal>&nbsp;</p>
+
+<p class=MsoNormal>            &lt;div class=&quot;form-group&quot;&gt;</p>
+
+<p class=MsoNormal>              &lt;label for=&quot;leaveType&quot;&gt;Leave
+Type&lt;/label&gt;</p>
+
+<p class=MsoNormal>              &lt;select id=&quot;leaveType&quot;
+required&gt;</p>
+
+<p class=MsoNormal>                &lt;option value=&quot;Casual
+Leave&quot;&gt;Casual Leave (Max 4 Days)&lt;/option&gt;</p>
+
+<p class=MsoNormal>                &lt;option value=&quot;Sick
+Leave&quot;&gt;Sick Leave (Max 2 Days)&lt;/option&gt;</p>
+
+<p class=MsoNormal>              &lt;/select&gt;</p>
+
+<p class=MsoNormal>            &lt;/div&gt;</p>
+
+<p class=MsoNormal>&nbsp;</p>
+
+<p class=MsoNormal>            &lt;div class=&quot;grid-2&quot;
+style=&quot;gap: 10px;&quot;&gt;</p>
+
+<p class=MsoNormal>              &lt;div class=&quot;form-group&quot;&gt;</p>
+
+<p class=MsoNormal>                &lt;label for=&quot;startDate&quot;&gt;Start
+Date&lt;/label&gt;</p>
+
+<p class=MsoNormal>                &lt;input type=&quot;date&quot;
+id=&quot;startDate&quot; required /&gt;</p>
+
+<p class=MsoNormal>              &lt;/div&gt;</p>
+
+<p class=MsoNormal>              &lt;div class=&quot;form-group&quot;&gt;</p>
+
+<p class=MsoNormal>                &lt;label for=&quot;endDate&quot;&gt;End
+Date&lt;/label&gt;</p>
+
+<p class=MsoNormal>                &lt;input type=&quot;date&quot;
+id=&quot;endDate&quot; required /&gt;</p>
+
+<p class=MsoNormal>              &lt;/div&gt;</p>
+
+<p class=MsoNormal>            &lt;/div&gt;</p>
+
+<p class=MsoNormal>&nbsp;</p>
+
+<p class=MsoNormal>            &lt;div class=&quot;form-group&quot;&gt;</p>
+
+<p class=MsoNormal>              &lt;label
+for=&quot;reason&quot;&gt;Reason&lt;/label&gt;</p>
+
+<p class=MsoNormal>              &lt;textarea id=&quot;reason&quot;
+rows=&quot;2&quot; placeholder=&quot;Enter reason for leave...&quot;
+required&gt;&lt;/textarea&gt;</p>
+
+<p class=MsoNormal>            &lt;/div&gt;</p>
+
+<p class=MsoNormal>&nbsp;</p>
+
+<p class=MsoNormal>            &lt;button type=&quot;submit&quot;
+class=&quot;btn btn-primary&quot;&gt;Submit Leave Application&lt;/button&gt;</p>
+
+<p class=MsoNormal>          &lt;/form&gt;</p>
+
+<p class=MsoNormal>        &lt;/div&gt;</p>
+
+<p class=MsoNormal>&nbsp;</p>
+
+<p class=MsoNormal>        &lt;div class=&quot;card&quot;&gt;</p>
+
+<p class=MsoNormal>          &lt;h2&gt;My Leave Balance &amp;amp; Current
+Month&lt;/h2&gt;</p>
+
+<p class=MsoNormal>          &lt;div id=&quot;staffBalanceSummary&quot;
+class=&quot;stats-grid&quot; style=&quot;margin-bottom:
+14px;&quot;&gt;&lt;/div&gt;</p>
+
+<p class=MsoNormal>          &lt;p class=&quot;hint&quot;&gt;</p>
+
+<p class=MsoNormal>            Policy: Each employee gets &lt;strong&gt;4
+Casual Leave&lt;/strong&gt; days and &lt;strong&gt;2 Sick Leave&lt;/strong&gt;
+days.</p>
+
+<p class=MsoNormal>            HR &amp;amp; Manager access is locked and
+separate from the staff view.</p>
+
+<p class=MsoNormal>          &lt;/p&gt;</p>
+
+<p class=MsoNormal>        &lt;/div&gt;</p>
+
+<p class=MsoNormal>      &lt;/div&gt;</p>
+
+<p class=MsoNormal>&nbsp;</p>
+
+<p class=MsoNormal>      &lt;div class=&quot;card&quot; style=&quot;margin-top:
+20px;&quot;&gt;</p>
+
+<p class=MsoNormal>        &lt;h2&gt;My Leave Requests&lt;/h2&gt;</p>
+
+<p class=MsoNormal>        &lt;div class=&quot;table-wrap&quot;&gt;</p>
+
+<p class=MsoNormal>          &lt;table&gt;</p>
+
+<p class=MsoNormal>            &lt;thead&gt;</p>
+
+<p class=MsoNormal>              &lt;tr&gt;</p>
+
+<p class=MsoNormal>                &lt;th&gt;Employee&lt;/th&gt;</p>
+
+<p class=MsoNormal>                &lt;th&gt;Department&lt;/th&gt;</p>
+
+<p class=MsoNormal>                &lt;th&gt;Type&lt;/th&gt;</p>
+
+<p class=MsoNormal>                &lt;th&gt;Dates&lt;/th&gt;</p>
+
+<p class=MsoNormal>                &lt;th&gt;Days&lt;/th&gt;</p>
+
+<p class=MsoNormal>                &lt;th&gt;Reason&lt;/th&gt;</p>
+
+<p class=MsoNormal>                &lt;th&gt;Status&lt;/th&gt;</p>
+
+<p class=MsoNormal>              &lt;/tr&gt;</p>
+
+<p class=MsoNormal>            &lt;/thead&gt;</p>
+
+<p class=MsoNormal>            &lt;tbody
+id=&quot;staffRequestsBody&quot;&gt;&lt;/tbody&gt;</p>
+
+<p class=MsoNormal>          &lt;/table&gt;</p>
+
+<p class=MsoNormal>        &lt;/div&gt;</p>
+
+<p class=MsoNormal>      &lt;/div&gt;</p>
+
+<p class=MsoNormal>    &lt;/section&gt;</p>
+
+<p class=MsoNormal>&nbsp;</p>
+
+<p class=MsoNormal>    &lt;!-- HR &amp; MANAGER LOCK SCREEN --&gt;</p>
+
+<p class=MsoNormal>    &lt;section id=&quot;lockView&quot;
+class=&quot;hidden&quot;&gt;</p>
+
+<p class=MsoNormal>      &lt;div class=&quot;card lock-box&quot;&gt;</p>
+
+<p class=MsoNormal>        &lt;h2&gt;<span style='font-family:"Segoe UI Emoji",sans-serif'>&#128274;</span>
+HR &amp;amp; Manager Portal Lock&lt;/h2&gt;</p>
+
+<p class=MsoNormal>        &lt;p class=&quot;hint&quot;
+style=&quot;margin-bottom: 14px; margin-top: 0;&quot;&gt;</p>
+
+<p class=MsoNormal>          Staff members cannot view approvals, rejections,
+or team leave summaries without authorization.</p>
+
+<p class=MsoNormal>        &lt;/p&gt;</p>
+
+<p class=MsoNormal>        &lt;div id=&quot;lockMsg&quot;&gt;&lt;/div&gt;</p>
+
+<p class=MsoNormal>        &lt;form
+onsubmit=&quot;unlockManagement(event)&quot;&gt;</p>
+
+<p class=MsoNormal>          &lt;div class=&quot;form-group&quot;&gt;</p>
+
+<p class=MsoNormal>            &lt;label for=&quot;roleSelect&quot;&gt;Sign in
+As&lt;/label&gt;</p>
+
+<p class=MsoNormal>            &lt;select id=&quot;roleSelect&quot;&gt;</p>
+
+<p class=MsoNormal>              &lt;option
+value=&quot;HR&quot;&gt;HR&lt;/option&gt;</p>
+
+<p class=MsoNormal>              &lt;option
+value=&quot;Manager&quot;&gt;Manager&lt;/option&gt;</p>
+
+<p class=MsoNormal>            &lt;/select&gt;</p>
+
+<p class=MsoNormal>          &lt;/div&gt;</p>
+
+<p class=MsoNormal>          &lt;div class=&quot;form-group&quot;&gt;</p>
+
+<p class=MsoNormal>            &lt;label
+for=&quot;portalPassword&quot;&gt;Security Password&lt;/label&gt;</p>
+
+<p class=MsoNormal>            &lt;input type=&quot;password&quot;
+id=&quot;portalPassword&quot; placeholder=&quot;Enter password&quot; required
+/&gt;</p>
+
+<p class=MsoNormal>          &lt;/div&gt;</p>
+
+<p class=MsoNormal>          &lt;button type=&quot;submit&quot; class=&quot;btn
+btn-primary&quot; style=&quot;width: 100%;&quot;&gt;Unlock
+Portal&lt;/button&gt;</p>
+
+<p class=MsoNormal>        &lt;/form&gt;</p>
+
+<p class=MsoNormal>        &lt;p class=&quot;hint&quot;&gt;</p>
+
+<p class=MsoNormal>          Demo Passwords — HR:
+&lt;code&gt;ZIBA-HR-2026&lt;/code&gt; | Manager:
+&lt;code&gt;ZIBA-MGR-2026&lt;/code&gt;</p>
+
+<p class=MsoNormal>        &lt;/p&gt;</p>
+
+<p class=MsoNormal>      &lt;/div&gt;</p>
+
+<p class=MsoNormal>    &lt;/section&gt;</p>
+
+<p class=MsoNormal>&nbsp;</p>
+
+<p class=MsoNormal>    &lt;!-- HR &amp; MANAGER PORTAL --&gt;</p>
+
+<p class=MsoNormal>    &lt;section id=&quot;managementView&quot;
+class=&quot;hidden&quot;&gt;</p>
+
+<p class=MsoNormal>      &lt;div class=&quot;toolbar&quot;&gt;</p>
+
+<p class=MsoNormal>        &lt;div class=&quot;toolbar-left&quot;&gt;</p>
+
+<p class=MsoNormal>          &lt;span class=&quot;badge badge-Approved&quot;
+id=&quot;activeRoleBadge&quot;&gt;Signed in as HR&lt;/span&gt;</p>
+
+<p class=MsoNormal>          &lt;select id=&quot;filterDept&quot;
+onchange=&quot;renderManagement()&quot;&gt;</p>
+
+<p class=MsoNormal>            &lt;option value=&quot;ALL&quot;&gt;All
+Departments&lt;/option&gt;</p>
+
+<p class=MsoNormal>            &lt;option value=&quot;Showroom
+Sales&quot;&gt;Showroom Sales&lt;/option&gt;</p>
+
+<p class=MsoNormal>            &lt;option
+value=&quot;Marketing&quot;&gt;Marketing&lt;/option&gt;</p>
+
+<p class=MsoNormal>          &lt;/select&gt;</p>
+
+<p class=MsoNormal>          &lt;select id=&quot;filterStatus&quot;
+onchange=&quot;renderManagement()&quot;&gt;</p>
+
+<p class=MsoNormal>            &lt;option value=&quot;ALL&quot;&gt;All
+Statuses&lt;/option&gt;</p>
+
+<p class=MsoNormal>            &lt;option
+value=&quot;Pending&quot;&gt;Pending&lt;/option&gt;</p>
+
+<p class=MsoNormal>            &lt;option
+value=&quot;Approved&quot;&gt;Approved&lt;/option&gt;</p>
+
+<p class=MsoNormal>            &lt;option
+value=&quot;Rejected&quot;&gt;Rejected&lt;/option&gt;</p>
+
+<p class=MsoNormal>          &lt;/select&gt;</p>
+
+<p class=MsoNormal>        &lt;/div&gt;</p>
+
+<p class=MsoNormal>        &lt;div class=&quot;toolbar-right&quot;&gt;</p>
+
+<p class=MsoNormal>          &lt;button class=&quot;btn btn-primary&quot;
+onclick=&quot;exportLeaveCSV()&quot;&gt;Export Leave CSV&lt;/button&gt;</p>
+
+<p class=MsoNormal>          &lt;button class=&quot;btn btn-reject&quot;
+style=&quot;padding: 9px 14px; font-size: 0.88rem;&quot;
+onclick=&quot;resetDemoData()&quot;&gt;Reset Demo Data&lt;/button&gt;</p>
+
+<p class=MsoNormal>          &lt;button class=&quot;btn btn-secondary&quot;
+onclick=&quot;lockManagement()&quot;&gt;Lock Portal&lt;/button&gt;</p>
+
+<p class=MsoNormal>        &lt;/div&gt;</p>
+
+<p class=MsoNormal>      &lt;/div&gt;</p>
+
+<p class=MsoNormal>&nbsp;</p>
+
+<p class=MsoNormal>      &lt;div id=&quot;mgmtMsg&quot;&gt;&lt;/div&gt;</p>
+
+<p class=MsoNormal>&nbsp;</p>
+
+<p class=MsoNormal>      &lt;div class=&quot;stats-grid&quot;
+id=&quot;mgmtStats&quot;&gt;&lt;/div&gt;</p>
+
+<p class=MsoNormal>&nbsp;</p>
+
+<p class=MsoNormal>      &lt;div class=&quot;card&quot;
+style=&quot;margin-bottom: 20px;&quot;&gt;</p>
+
+<p class=MsoNormal>        &lt;h2&gt;Add New Employee&lt;/h2&gt;</p>
+
+<p class=MsoNormal>        &lt;form class=&quot;inline-form&quot;
+onsubmit=&quot;addEmployee(event)&quot;&gt;</p>
+
+<p class=MsoNormal>          &lt;div class=&quot;form-group&quot;&gt;</p>
+
+<p class=MsoNormal>            &lt;label for=&quot;newEmpName&quot;&gt;Employee
+Full Name&lt;/label&gt;</p>
+
+<p class=MsoNormal>            &lt;input type=&quot;text&quot;
+id=&quot;newEmpName&quot; placeholder=&quot;e.g., Meera Krishnan&quot; required
+/&gt;</p>
+
+<p class=MsoNormal>          &lt;/div&gt;</p>
+
+<p class=MsoNormal>          &lt;div class=&quot;form-group&quot;&gt;</p>
+
+<p class=MsoNormal>            &lt;label
+for=&quot;newEmpDept&quot;&gt;Department&lt;/label&gt;</p>
+
+<p class=MsoNormal>            &lt;select id=&quot;newEmpDept&quot;
+required&gt;</p>
+
+<p class=MsoNormal>              &lt;option value=&quot;Showroom
+Sales&quot;&gt;Showroom Sales&lt;/option&gt;</p>
+
+<p class=MsoNormal>              &lt;option
+value=&quot;Marketing&quot;&gt;Marketing&lt;/option&gt;</p>
+
+<p class=MsoNormal>            &lt;/select&gt;</p>
+
+<p class=MsoNormal>          &lt;/div&gt;</p>
+
+<p class=MsoNormal>          &lt;div&gt;</p>
+
+<p class=MsoNormal>            &lt;button type=&quot;submit&quot;
+class=&quot;btn btn-primary&quot; style=&quot;width: 100%;&quot;&gt;</p>
+
+<p class=MsoNormal>              + Add Employee (4 CL / 2 SL)</p>
+
+<p class=MsoNormal>            &lt;/button&gt;</p>
+
+<p class=MsoNormal>          &lt;/div&gt;</p>
+
+<p class=MsoNormal>        &lt;/form&gt;</p>
+
+<p class=MsoNormal>      &lt;/div&gt;</p>
+
+<p class=MsoNormal>&nbsp;</p>
+
+<p class=MsoNormal>      &lt;div class=&quot;card&quot;
+style=&quot;margin-bottom: 20px;&quot;&gt;</p>
+
+<p class=MsoNormal>        &lt;h2&gt;Employee Leave Quotas &amp;amp; Current
+Month Leave Taken&lt;/h2&gt;</p>
+
+<p class=MsoNormal>        &lt;div class=&quot;table-wrap&quot;&gt;</p>
+
+<p class=MsoNormal>          &lt;table&gt;</p>
+
+<p class=MsoNormal>            &lt;thead&gt;</p>
+
+<p class=MsoNormal>              &lt;tr&gt;</p>
+
+<p class=MsoNormal>                &lt;th&gt;Employee&lt;/th&gt;</p>
+
+<p class=MsoNormal>                &lt;th&gt;Department&lt;/th&gt;</p>
+
+<p class=MsoNormal>                &lt;th&gt;Casual Left (of 4)&lt;/th&gt;</p>
+
+<p class=MsoNormal>                &lt;th&gt;Sick Left (of 2)&lt;/th&gt;</p>
+
+<p class=MsoNormal>                &lt;th&gt;Days Taken (Current
+Month)&lt;/th&gt;</p>
+
+<p class=MsoNormal>                &lt;th&gt;Manage Quota&lt;/th&gt;</p>
+
+<p class=MsoNormal>              &lt;/tr&gt;</p>
+
+<p class=MsoNormal>            &lt;/thead&gt;</p>
+
+<p class=MsoNormal>            &lt;tbody
+id=&quot;employeeSummaryBody&quot;&gt;&lt;/tbody&gt;</p>
+
+<p class=MsoNormal>          &lt;/table&gt;</p>
+
+<p class=MsoNormal>        &lt;/div&gt;</p>
+
+<p class=MsoNormal>      &lt;/div&gt;</p>
+
+<p class=MsoNormal>&nbsp;</p>
+
+<p class=MsoNormal>      &lt;div class=&quot;card&quot;&gt;</p>
+
+<p class=MsoNormal>        &lt;h2&gt;Leave Requests — Approve or
+Reject&lt;/h2&gt;</p>
+
+<p class=MsoNormal>        &lt;div class=&quot;table-wrap&quot;&gt;</p>
+
+<p class=MsoNormal>          &lt;table&gt;</p>
+
+<p class=MsoNormal>            &lt;thead&gt;</p>
+
+<p class=MsoNormal>              &lt;tr&gt;</p>
+
+<p class=MsoNormal>                &lt;th&gt;Employee&lt;/th&gt;</p>
+
+<p class=MsoNormal>                &lt;th&gt;Department&lt;/th&gt;</p>
+
+<p class=MsoNormal>                &lt;th&gt;Type&lt;/th&gt;</p>
+
+<p class=MsoNormal>                &lt;th&gt;Dates&lt;/th&gt;</p>
+
+<p class=MsoNormal>                &lt;th&gt;Days&lt;/th&gt;</p>
+
+<p class=MsoNormal>                &lt;th&gt;Reason&lt;/th&gt;</p>
+
+<p class=MsoNormal>                &lt;th&gt;Status&lt;/th&gt;</p>
+
+<p class=MsoNormal>                &lt;th&gt;Action&lt;/th&gt;</p>
+
+<p class=MsoNormal>              &lt;/tr&gt;</p>
+
+<p class=MsoNormal>            &lt;/thead&gt;</p>
+
+<p class=MsoNormal>            &lt;tbody
+id=&quot;mgmtRequestsBody&quot;&gt;&lt;/tbody&gt;</p>
+
+<p class=MsoNormal>          &lt;/table&gt;</p>
+
+<p class=MsoNormal>        &lt;/div&gt;</p>
+
+<p class=MsoNormal>      &lt;/div&gt;</p>
+
+<p class=MsoNormal>    &lt;/section&gt;</p>
+
+<p class=MsoNormal>  &lt;/main&gt;</p>
+
+<p class=MsoNormal>&nbsp;</p>
+
+<p class=MsoNormal>  &lt;script&gt;</p>
+
+<p class=MsoNormal>    const STORAGE_KEY =
+&quot;ziba_gold_diamonds_leave_v1&quot;;</p>
+
+<p class=MsoNormal>    const PASSWORDS = {</p>
+
+<p class=MsoNormal>      HR: &quot;ZIBA-HR-2026&quot;,</p>
+
+<p class=MsoNormal>      Manager: &quot;ZIBA-MGR-2026&quot;</p>
+
+<p class=MsoNormal>    };</p>
+
+<p class=MsoNormal>&nbsp;</p>
+
+<p class=MsoNormal>    function getDefaultState() {</p>
+
+<p class=MsoNormal>      return {</p>
+
+<p class=MsoNormal>        unlockedRole: null,</p>
+
+<p class=MsoNormal>        employees: [</p>
+
+<p class=MsoNormal>          { id: &quot;emp1&quot;, name: &quot;Ananya
+Sharma&quot;, department: &quot;Showroom Sales&quot;, casualLeft: 4, sickLeft:
+2 },</p>
+
+<p class=MsoNormal>          { id: &quot;emp2&quot;, name: &quot;Karthik
+Nair&quot;, department: &quot;Showroom Sales&quot;, casualLeft: 3, sickLeft: 2
+},</p>
+
+<p class=MsoNormal>          { id: &quot;emp3&quot;, name: &quot;Divya
+Menon&quot;, department: &quot;Marketing&quot;, casualLeft: 4, sickLeft: 1 },</p>
+
+<p class=MsoNormal>          { id: &quot;emp4&quot;, name: &quot;Rohan
+Verma&quot;, department: &quot;Marketing&quot;, casualLeft: 2, sickLeft: 2 }</p>
+
+<p class=MsoNormal>        ],</p>
+
+<p class=MsoNormal>        requests: [</p>
+
+<p class=MsoNormal>          {</p>
+
+<p class=MsoNormal>            id: &quot;req1&quot;,</p>
+
+<p class=MsoNormal>            employeeId: &quot;emp2&quot;,</p>
+
+<p class=MsoNormal>            employeeName: &quot;Karthik Nair&quot;,</p>
+
+<p class=MsoNormal>            department: &quot;Showroom Sales&quot;,</p>
+
+<p class=MsoNormal>            leaveType: &quot;Casual Leave&quot;,</p>
+
+<p class=MsoNormal>            startDate: currentMonthDate(3),</p>
+
+<p class=MsoNormal>            endDate: currentMonthDate(3),</p>
+
+<p class=MsoNormal>            days: 1,</p>
+
+<p class=MsoNormal>            reason: &quot;Family function&quot;,</p>
+
+<p class=MsoNormal>            status: &quot;Approved&quot;</p>
+
+<p class=MsoNormal>          },</p>
+
+<p class=MsoNormal>          {</p>
+
+<p class=MsoNormal>            id: &quot;req2&quot;,</p>
+
+<p class=MsoNormal>            employeeId: &quot;emp3&quot;,</p>
+
+<p class=MsoNormal>            employeeName: &quot;Divya Menon&quot;,</p>
+
+<p class=MsoNormal>            department: &quot;Marketing&quot;,</p>
+
+<p class=MsoNormal>            leaveType: &quot;Sick Leave&quot;,</p>
+
+<p class=MsoNormal>            startDate: currentMonthDate(5),</p>
+
+<p class=MsoNormal>            endDate: currentMonthDate(5),</p>
+
+<p class=MsoNormal>            days: 1,</p>
+
+<p class=MsoNormal>            reason: &quot;Fever and rest&quot;,</p>
+
+<p class=MsoNormal>            status: &quot;Approved&quot;</p>
+
+<p class=MsoNormal>          },</p>
+
+<p class=MsoNormal>          {</p>
+
+<p class=MsoNormal>            id: &quot;req3&quot;,</p>
+
+<p class=MsoNormal>            employeeId: &quot;emp1&quot;,</p>
+
+<p class=MsoNormal>            employeeName: &quot;Ananya Sharma&quot;,</p>
+
+<p class=MsoNormal>            department: &quot;Showroom Sales&quot;,</p>
+
+<p class=MsoNormal>            leaveType: &quot;Casual Leave&quot;,</p>
+
+<p class=MsoNormal>            startDate: currentMonthDate(12),</p>
+
+<p class=MsoNormal>            endDate: currentMonthDate(13),</p>
+
+<p class=MsoNormal>            days: 2,</p>
+
+<p class=MsoNormal>            reason: &quot;Personal travel&quot;,</p>
+
+<p class=MsoNormal>            status: &quot;Pending&quot;</p>
+
+<p class=MsoNormal>          }</p>
+
+<p class=MsoNormal>        ]</p>
+
+<p class=MsoNormal>      };</p>
+
+<p class=MsoNormal>    }</p>
+
+<p class=MsoNormal>&nbsp;</p>
+
+<p class=MsoNormal>    function currentMonthDate(dayOfMonth) {</p>
+
+<p class=MsoNormal>      const now = new Date();</p>
+
+<p class=MsoNormal>      const y = now.getFullYear();</p>
+
+<p class=MsoNormal>      const m = String(now.getMonth() + 1).padStart(2,
+&quot;0&quot;);</p>
+
+<p class=MsoNormal>      const maxDay = new Date(y, now.getMonth() + 1,
+0).getDate();</p>
+
+<p class=MsoNormal>      const d = String(Math.min(dayOfMonth,
+maxDay)).padStart(2, &quot;0&quot;);</p>
+
+<p class=MsoNormal>      return `${y}-${m}-${d}`;</p>
+
+<p class=MsoNormal>    }</p>
+
+<p class=MsoNormal>&nbsp;</p>
+
+<p class=MsoNormal>    function loadState() {</p>
+
+<p class=MsoNormal>      try {</p>
+
+<p class=MsoNormal>        const raw = localStorage.getItem(STORAGE_KEY);</p>
+
+<p class=MsoNormal>        if (!raw) return getDefaultState();</p>
+
+<p class=MsoNormal>        return { ...getDefaultState(), ...JSON.parse(raw) };</p>
+
+<p class=MsoNormal>      } catch {</p>
+
+<p class=MsoNormal>        return getDefaultState();</p>
+
+<p class=MsoNormal>      }</p>
+
+<p class=MsoNormal>    }</p>
+
+<p class=MsoNormal>&nbsp;</p>
+
+<p class=MsoNormal>    let state = loadState();</p>
+
+<p class=MsoNormal>    let editingEmployeeId = null;</p>
+
+<p class=MsoNormal>&nbsp;</p>
+
+<p class=MsoNormal>    function saveState() {</p>
+
+<p class=MsoNormal>      localStorage.setItem(STORAGE_KEY,
+JSON.stringify(state));</p>
+
+<p class=MsoNormal>    }</p>
+
+<p class=MsoNormal>&nbsp;</p>
+
+<p class=MsoNormal>    function resetDemoData() {</p>
+
+<p class=MsoNormal>      if (!confirm(&quot;Reset all employees, balances, and
+leave requests back to demo defaults?&quot;)) {</p>
+
+<p class=MsoNormal>        return;</p>
+
+<p class=MsoNormal>      }</p>
+
+<p class=MsoNormal>      const activeRole = state.unlockedRole;</p>
+
+<p class=MsoNormal>      state = getDefaultState();</p>
+
+<p class=MsoNormal>      state.unlockedRole = activeRole;</p>
+
+<p class=MsoNormal>      editingEmployeeId = null;</p>
+
+<p class=MsoNormal>      saveState();</p>
+
+<p class=MsoNormal>      populateEmployeeSelect();</p>
+
+<p class=MsoNormal>      renderStaffBalance();</p>
+
+<p class=MsoNormal>      renderManagement();</p>
+
+<p class=MsoNormal>      document.getElementById(&quot;mgmtMsg&quot;).innerHTML
+=</p>
+
+<p class=MsoNormal>        `&lt;div class=&quot;alert
+alert-success&quot;&gt;Demo data reset to default Ziba Gold and Diamonds
+records.&lt;/div&gt;`;</p>
+
+<p class=MsoNormal>    }</p>
+
+<p class=MsoNormal>&nbsp;</p>
+
+<p class=MsoNormal>    function calcDays(startStr, endStr) {</p>
+
+<p class=MsoNormal>      const s = new Date(startStr + &quot;T00:00:00&quot;);</p>
+
+<p class=MsoNormal>      const e = new Date(endStr + &quot;T00:00:00&quot;);</p>
+
+<p class=MsoNormal>      if (isNaN(s) || isNaN(e) || e &lt; s) return 0;</p>
+
+<p class=MsoNormal>      return Math.floor((e - s) / (1000 * 60 * 60 * 24)) +
+1;</p>
+
+<p class=MsoNormal>    }</p>
+
+<p class=MsoNormal>&nbsp;</p>
+
+<p class=MsoNormal>    function overlapDaysInCurrentMonth(startStr, endStr) {</p>
+
+<p class=MsoNormal>      const now = new Date();</p>
+
+<p class=MsoNormal>      const monthStart = new Date(now.getFullYear(),
+now.getMonth(), 1);</p>
+
+<p class=MsoNormal>      const monthEnd = new Date(now.getFullYear(),
+now.getMonth() + 1, 0);</p>
+
+<p class=MsoNormal>      const s = new Date(startStr + &quot;T00:00:00&quot;);</p>
+
+<p class=MsoNormal>      const e = new Date(endStr + &quot;T00:00:00&quot;);</p>
+
+<p class=MsoNormal>      const maxStart = s &gt; monthStart ? s : monthStart;</p>
+
+<p class=MsoNormal>      const minEnd = e &lt; monthEnd ? e : monthEnd;</p>
+
+<p class=MsoNormal>      if (minEnd &lt; maxStart) return 0;</p>
+
+<p class=MsoNormal>      return Math.floor((minEnd - maxStart) / (1000 * 60 *
+60 * 24)) + 1;</p>
+
+<p class=MsoNormal>    }</p>
+
+<p class=MsoNormal>&nbsp;</p>
+
+<p class=MsoNormal>    function getCurrentMonthTakenDays(employeeId) {</p>
+
+<p class=MsoNormal>      return state.requests</p>
+
+<p class=MsoNormal>        .filter((r) =&gt; r.employeeId === employeeId
+&amp;&amp; r.status === &quot;Approved&quot;)</p>
+
+<p class=MsoNormal>        .reduce((sum, r) =&gt; sum +
+overlapDaysInCurrentMonth(r.startDate, r.endDate), 0);</p>
+
+<p class=MsoNormal>    }</p>
+
+<p class=MsoNormal>&nbsp;</p>
+
+<p class=MsoNormal>    function switchTab(view) {</p>
+
+<p class=MsoNormal>     
+document.querySelectorAll(&quot;.tab-btn&quot;).forEach((btn) =&gt; {</p>
+
+<p class=MsoNormal>        btn.classList.toggle(&quot;active&quot;,
+btn.dataset.view === view);</p>
+
+<p class=MsoNormal>      });</p>
+
+<p class=MsoNormal>&nbsp;</p>
+
+<p class=MsoNormal>     
+document.getElementById(&quot;staffView&quot;).classList.add(&quot;hidden&quot;);</p>
+
+<p class=MsoNormal>     
+document.getElementById(&quot;lockView&quot;).classList.add(&quot;hidden&quot;);</p>
+
+<p class=MsoNormal>     
+document.getElementById(&quot;managementView&quot;).classList.add(&quot;hidden&quot;);</p>
+
+<p class=MsoNormal>&nbsp;</p>
+
+<p class=MsoNormal>      if (view === &quot;staff&quot;) {</p>
+
+<p class=MsoNormal>       
+document.getElementById(&quot;staffView&quot;).classList.remove(&quot;hidden&quot;);</p>
+
+<p class=MsoNormal>        renderStaff();</p>
+
+<p class=MsoNormal>      } else if (view === &quot;management&quot;) {</p>
+
+<p class=MsoNormal>        if (state.unlockedRole) {</p>
+
+<p class=MsoNormal>         
+document.getElementById(&quot;managementView&quot;).classList.remove(&quot;hidden&quot;);</p>
+
+<p class=MsoNormal>          renderManagement();</p>
+
+<p class=MsoNormal>        } else {</p>
+
+<p class=MsoNormal>         
+document.getElementById(&quot;lockView&quot;).classList.remove(&quot;hidden&quot;);</p>
+
+<p class=MsoNormal>        }</p>
+
+<p class=MsoNormal>      }</p>
+
+<p class=MsoNormal>    }</p>
+
+<p class=MsoNormal>&nbsp;</p>
+
+<p class=MsoNormal>    function updateLockIcon() {</p>
+
+<p class=MsoNormal>      const el =
+document.getElementById(&quot;navLockIcon&quot;);</p>
+
+<p class=MsoNormal>      el.textContent = state.unlockedRole ? `<span
+style='font-family:"Segoe UI Emoji",sans-serif'>&#128275;</span>
+(${state.unlockedRole})` : &quot;<span style='font-family:"Segoe UI Emoji",sans-serif'>&#128274;</span>&quot;;</p>
+
+<p class=MsoNormal>    }</p>
+
+<p class=MsoNormal>&nbsp;</p>
+
+<p class=MsoNormal>    function unlockManagement(e) {</p>
+
+<p class=MsoNormal>      e.preventDefault();</p>
+
+<p class=MsoNormal>      const role =
+document.getElementById(&quot;roleSelect&quot;).value;</p>
+
+<p class=MsoNormal>      const pwd =
+document.getElementById(&quot;portalPassword&quot;).value;</p>
+
+<p class=MsoNormal>      const msgEl =
+document.getElementById(&quot;lockMsg&quot;);</p>
+
+<p class=MsoNormal>&nbsp;</p>
+
+<p class=MsoNormal>      if (PASSWORDS[role] === pwd) {</p>
+
+<p class=MsoNormal>        state.unlockedRole = role;</p>
+
+<p class=MsoNormal>        saveState();</p>
+
+<p class=MsoNormal>        updateLockIcon();</p>
+
+<p class=MsoNormal>       
+document.getElementById(&quot;portalPassword&quot;).value = &quot;&quot;;</p>
+
+<p class=MsoNormal>        msgEl.innerHTML = &quot;&quot;;</p>
+
+<p class=MsoNormal>        switchTab(&quot;management&quot;);</p>
+
+<p class=MsoNormal>      } else {</p>
+
+<p class=MsoNormal>        msgEl.innerHTML = `&lt;div class=&quot;alert
+alert-error&quot;&gt;Invalid password for ${role}. Please try
+again.&lt;/div&gt;`;</p>
+
+<p class=MsoNormal>      }</p>
+
+<p class=MsoNormal>    }</p>
+
+<p class=MsoNormal>&nbsp;</p>
+
+<p class=MsoNormal>    function lockManagement() {</p>
+
+<p class=MsoNormal>      state.unlockedRole = null;</p>
+
+<p class=MsoNormal>      editingEmployeeId = null;</p>
+
+<p class=MsoNormal>      saveState();</p>
+
+<p class=MsoNormal>      updateLockIcon();</p>
+
+<p class=MsoNormal>      switchTab(&quot;staff&quot;);</p>
+
+<p class=MsoNormal>    }</p>
+
+<p class=MsoNormal>&nbsp;</p>
+
+<p class=MsoNormal>    function addEmployee(e) {</p>
+
+<p class=MsoNormal>      e.preventDefault();</p>
+
+<p class=MsoNormal>      const msgEl =
+document.getElementById(&quot;mgmtMsg&quot;);</p>
+
+<p class=MsoNormal>      const nameInput =
+document.getElementById(&quot;newEmpName&quot;);</p>
+
+<p class=MsoNormal>      const deptInput =
+document.getElementById(&quot;newEmpDept&quot;);</p>
+
+<p class=MsoNormal>      const name = nameInput.value.trim();</p>
+
+<p class=MsoNormal>      const department = deptInput.value;</p>
+
+<p class=MsoNormal>&nbsp;</p>
+
+<p class=MsoNormal>      if (!name) return;</p>
+
+<p class=MsoNormal>&nbsp;</p>
+
+<p class=MsoNormal>      const duplicate = state.employees.some(</p>
+
+<p class=MsoNormal>        (emp) =&gt; emp.name.toLowerCase() ===
+name.toLowerCase() &amp;&amp; emp.department === department</p>
+
+<p class=MsoNormal>      );</p>
+
+<p class=MsoNormal>      if (duplicate) {</p>
+
+<p class=MsoNormal>        msgEl.innerHTML = `&lt;div class=&quot;alert
+alert-error&quot;&gt;${name} is already listed in ${department}.&lt;/div&gt;`;</p>
+
+<p class=MsoNormal>        return;</p>
+
+<p class=MsoNormal>      }</p>
+
+<p class=MsoNormal>&nbsp;</p>
+
+<p class=MsoNormal>      const newEmp = {</p>
+
+<p class=MsoNormal>        id: &quot;emp_&quot; + Date.now(),</p>
+
+<p class=MsoNormal>        name,</p>
+
+<p class=MsoNormal>        department,</p>
+
+<p class=MsoNormal>        casualLeft: 4,</p>
+
+<p class=MsoNormal>        sickLeft: 2</p>
+
+<p class=MsoNormal>      };</p>
+
+<p class=MsoNormal>&nbsp;</p>
+
+<p class=MsoNormal>      state.employees.push(newEmp);</p>
+
+<p class=MsoNormal>      saveState();</p>
+
+<p class=MsoNormal>      nameInput.value = &quot;&quot;;</p>
+
+<p class=MsoNormal>      populateEmployeeSelect();</p>
+
+<p class=MsoNormal>      renderStaffBalance();</p>
+
+<p class=MsoNormal>      renderManagement();</p>
+
+<p class=MsoNormal>      msgEl.innerHTML = `&lt;div class=&quot;alert
+alert-success&quot;&gt;Added &lt;strong&gt;${name}&lt;/strong&gt; to
+&lt;strong&gt;${department}&lt;/strong&gt; with 4 Casual Leave and 2 Sick Leave
+days.&lt;/div&gt;`;</p>
+
+<p class=MsoNormal>    }</p>
+
+<p class=MsoNormal>&nbsp;</p>
+
+<p class=MsoNormal>    function startEditBalance(empId) {</p>
+
+<p class=MsoNormal>      editingEmployeeId = empId;</p>
+
+<p class=MsoNormal>      renderManagement();</p>
+
+<p class=MsoNormal>    }</p>
+
+<p class=MsoNormal>&nbsp;</p>
+
+<p class=MsoNormal>    function cancelEditBalance() {</p>
+
+<p class=MsoNormal>      editingEmployeeId = null;</p>
+
+<p class=MsoNormal>      renderManagement();</p>
+
+<p class=MsoNormal>    }</p>
+
+<p class=MsoNormal>&nbsp;</p>
+
+<p class=MsoNormal>    function saveEmployeeBalance(empId) {</p>
+
+<p class=MsoNormal>      const msgEl =
+document.getElementById(&quot;mgmtMsg&quot;);</p>
+
+<p class=MsoNormal>      const emp = state.employees.find((item) =&gt; item.id
+=== empId);</p>
+
+<p class=MsoNormal>      if (!emp) return;</p>
+
+<p class=MsoNormal>&nbsp;</p>
+
+<p class=MsoNormal>      const casualVal =
+Number(document.getElementById(`editCasual_${empId}`).value);</p>
+
+<p class=MsoNormal>      const sickVal =
+Number(document.getElementById(`editSick_${empId}`).value);</p>
+
+<p class=MsoNormal>&nbsp;</p>
+
+<p class=MsoNormal>      if (</p>
+
+<p class=MsoNormal>        Number.isNaN(casualVal) || casualVal &lt; 0 ||
+casualVal &gt; 4 ||</p>
+
+<p class=MsoNormal>        Number.isNaN(sickVal) || sickVal &lt; 0 || sickVal
+&gt; 2</p>
+
+<p class=MsoNormal>      ) {</p>
+
+<p class=MsoNormal>        msgEl.innerHTML = `&lt;div class=&quot;alert
+alert-error&quot;&gt;Casual Leave must be 0–4 and Sick Leave must be
+0–2.&lt;/div&gt;`;</p>
+
+<p class=MsoNormal>        return;</p>
+
+<p class=MsoNormal>      }</p>
+
+<p class=MsoNormal>&nbsp;</p>
+
+<p class=MsoNormal>      emp.casualLeft = casualVal;</p>
+
+<p class=MsoNormal>      emp.sickLeft = sickVal;</p>
+
+<p class=MsoNormal>      editingEmployeeId = null;</p>
+
+<p class=MsoNormal>      saveState();</p>
+
+<p class=MsoNormal>      renderStaffBalance();</p>
+
+<p class=MsoNormal>      renderManagement();</p>
+
+<p class=MsoNormal>      msgEl.innerHTML = `&lt;div class=&quot;alert
+alert-success&quot;&gt;Updated leave balance for
+&lt;strong&gt;${emp.name}&lt;/strong&gt; (${casualVal} Casual, ${sickVal}
+Sick).&lt;/div&gt;`;</p>
+
+<p class=MsoNormal>    }</p>
+
+<p class=MsoNormal>&nbsp;</p>
+
+<p class=MsoNormal>    function csvEscape(val) {</p>
+
+<p class=MsoNormal>      const str = String(val ?? &quot;&quot;);</p>
+
+<p class=MsoNormal>      return `&quot;${str.replace(/&quot;/g,
+'&quot;&quot;')}&quot;`;</p>
+
+<p class=MsoNormal>    }</p>
+
+<p class=MsoNormal>&nbsp;</p>
+
+<p class=MsoNormal>    function getFilteredRequests() {</p>
+
+<p class=MsoNormal>      const deptFilter =
+document.getElementById(&quot;filterDept&quot;).value;</p>
+
+<p class=MsoNormal>      const statusFilter =
+document.getElementById(&quot;filterStatus&quot;).value;</p>
+
+<p class=MsoNormal>      return state.requests.filter((r) =&gt; {</p>
+
+<p class=MsoNormal>        const deptMatch = deptFilter === &quot;ALL&quot; ||
+r.department === deptFilter;</p>
+
+<p class=MsoNormal>        const statusMatch = statusFilter === &quot;ALL&quot;
+|| r.status === statusFilter;</p>
+
+<p class=MsoNormal>        return deptMatch &amp;&amp; statusMatch;</p>
+
+<p class=MsoNormal>      });</p>
+
+<p class=MsoNormal>    }</p>
+
+<p class=MsoNormal>&nbsp;</p>
+
+<p class=MsoNormal>    function exportLeaveCSV() {</p>
+
+<p class=MsoNormal>      const rows = getFilteredRequests();</p>
+
+<p class=MsoNormal>      const headers = [</p>
+
+<p class=MsoNormal>        &quot;Request ID&quot;,</p>
+
+<p class=MsoNormal>        &quot;Employee Name&quot;,</p>
+
+<p class=MsoNormal>        &quot;Department&quot;,</p>
+
+<p class=MsoNormal>        &quot;Leave Type&quot;,</p>
+
+<p class=MsoNormal>        &quot;Start Date&quot;,</p>
+
+<p class=MsoNormal>        &quot;End Date&quot;,</p>
+
+<p class=MsoNormal>        &quot;Days&quot;,</p>
+
+<p class=MsoNormal>        &quot;Reason&quot;,</p>
+
+<p class=MsoNormal>        &quot;Status&quot;</p>
+
+<p class=MsoNormal>      ];</p>
+
+<p class=MsoNormal>&nbsp;</p>
+
+<p class=MsoNormal>      const lines = [</p>
+
+<p class=MsoNormal>        headers.map(csvEscape).join(&quot;,&quot;),</p>
+
+<p class=MsoNormal>        ...rows.map((r) =&gt;</p>
+
+<p class=MsoNormal>          [</p>
+
+<p class=MsoNormal>            r.id,</p>
+
+<p class=MsoNormal>            r.employeeName,</p>
+
+<p class=MsoNormal>            r.department,</p>
+
+<p class=MsoNormal>            r.leaveType,</p>
+
+<p class=MsoNormal>            r.startDate,</p>
+
+<p class=MsoNormal>            r.endDate,</p>
+
+<p class=MsoNormal>            r.days,</p>
+
+<p class=MsoNormal>            r.reason,</p>
+
+<p class=MsoNormal>            r.status</p>
+
+<p class=MsoNormal>          ]</p>
+
+<p class=MsoNormal>            .map(csvEscape)</p>
+
+<p class=MsoNormal>            .join(&quot;,&quot;)</p>
+
+<p class=MsoNormal>        )</p>
+
+<p class=MsoNormal>      ];</p>
+
+<p class=MsoNormal>&nbsp;</p>
+
+<p class=MsoNormal>      const blob = new Blob([lines.join(&quot;\n&quot;)], {
+type: &quot;text/csv;charset=utf-8;&quot; });</p>
+
+<p class=MsoNormal>      const url = URL.createObjectURL(blob);</p>
+
+<p class=MsoNormal>      const a = document.createElement(&quot;a&quot;);</p>
+
+<p class=MsoNormal>      a.href = url;</p>
+
+<p class=MsoNormal>      a.download =
+&quot;ziba-gold-diamonds-leave-records.csv&quot;;</p>
+
+<p class=MsoNormal>      document.body.appendChild(a);</p>
+
+<p class=MsoNormal>      a.click();</p>
+
+<p class=MsoNormal>      document.body.removeChild(a);</p>
+
+<p class=MsoNormal>      URL.revokeObjectURL(url);</p>
+
+<p class=MsoNormal>    }</p>
+
+<p class=MsoNormal>&nbsp;</p>
+
+<p class=MsoNormal>    function populateEmployeeSelect() {</p>
+
+<p class=MsoNormal>      const sel =
+document.getElementById(&quot;staffName&quot;);</p>
+
+<p class=MsoNormal>      const currentVal = sel.value;</p>
+
+<p class=MsoNormal>      sel.innerHTML = state.employees</p>
+
+<p class=MsoNormal>        .map((emp) =&gt; `&lt;option
+value=&quot;${emp.id}&quot;&gt;${emp.name} (${emp.department})&lt;/option&gt;`)</p>
+
+<p class=MsoNormal>        .join(&quot;&quot;);</p>
+
+<p class=MsoNormal>      if (currentVal &amp;&amp; state.employees.some((e)
+=&gt; e.id === currentVal)) {</p>
+
+<p class=MsoNormal>        sel.value = currentVal;</p>
+
+<p class=MsoNormal>      }</p>
+
+<p class=MsoNormal>      syncDepartmentWithEmployee();</p>
+
+<p class=MsoNormal>    }</p>
+
+<p class=MsoNormal>&nbsp;</p>
+
+<p class=MsoNormal>    function syncDepartmentWithEmployee() {</p>
+
+<p class=MsoNormal>      const empId =
+document.getElementById(&quot;staffName&quot;).value;</p>
+
+<p class=MsoNormal>      const emp = state.employees.find((e) =&gt; e.id ===
+empId);</p>
+
+<p class=MsoNormal>      if (emp) {</p>
+
+<p class=MsoNormal>        document.getElementById(&quot;staffDept&quot;).value
+= emp.department;</p>
+
+<p class=MsoNormal>      }</p>
+
+<p class=MsoNormal>    }</p>
+
+<p class=MsoNormal>&nbsp;</p>
+
+<p class=MsoNormal>    function renderStaffBalance() {</p>
+
+<p class=MsoNormal>      syncDepartmentWithEmployee();</p>
+
+<p class=MsoNormal>      const empId =
+document.getElementById(&quot;staffName&quot;).value;</p>
+
+<p class=MsoNormal>      const emp = state.employees.find((e) =&gt; e.id ===
+empId);</p>
+
+<p class=MsoNormal>      if (!emp) return;</p>
+
+<p class=MsoNormal>&nbsp;</p>
+
+<p class=MsoNormal>      const takenThisMonth =
+getCurrentMonthTakenDays(emp.id);</p>
+
+<p class=MsoNormal>     
+document.getElementById(&quot;staffBalanceSummary&quot;).innerHTML = `</p>
+
+<p class=MsoNormal>        &lt;div class=&quot;stat-box&quot;&gt;</p>
+
+<p class=MsoNormal>          &lt;div class=&quot;stat-label&quot;&gt;Casual
+Leave Left&lt;/div&gt;</p>
+
+<p class=MsoNormal>          &lt;div
+class=&quot;stat-value&quot;&gt;${emp.casualLeft} / 4&lt;/div&gt;</p>
+
+<p class=MsoNormal>        &lt;/div&gt;</p>
+
+<p class=MsoNormal>        &lt;div class=&quot;stat-box&quot;&gt;</p>
+
+<p class=MsoNormal>          &lt;div class=&quot;stat-label&quot;&gt;Sick Leave
+Left&lt;/div&gt;</p>
+
+<p class=MsoNormal>          &lt;div
+class=&quot;stat-value&quot;&gt;${emp.sickLeft} / 2&lt;/div&gt;</p>
+
+<p class=MsoNormal>        &lt;/div&gt;</p>
+
+<p class=MsoNormal>        &lt;div class=&quot;stat-box&quot;&gt;</p>
+
+<p class=MsoNormal>          &lt;div class=&quot;stat-label&quot;&gt;Taken This
+Month&lt;/div&gt;</p>
+
+<p class=MsoNormal>          &lt;div
+class=&quot;stat-value&quot;&gt;${takenThisMonth} day(s)&lt;/div&gt;</p>
+
+<p class=MsoNormal>        &lt;/div&gt;</p>
+
+<p class=MsoNormal>      `;</p>
+
+<p class=MsoNormal>    }</p>
+
+<p class=MsoNormal>&nbsp;</p>
+
+<p class=MsoNormal>    function submitLeave(e) {</p>
+
+<p class=MsoNormal>      e.preventDefault();</p>
+
+<p class=MsoNormal>      const msgEl =
+document.getElementById(&quot;staffMsg&quot;);</p>
+
+<p class=MsoNormal>      const empId =
+document.getElementById(&quot;staffName&quot;).value;</p>
+
+<p class=MsoNormal>      const emp = state.employees.find((item) =&gt; item.id
+=== empId);</p>
+
+<p class=MsoNormal>      const department =
+document.getElementById(&quot;staffDept&quot;).value;</p>
+
+<p class=MsoNormal>      const leaveType =
+document.getElementById(&quot;leaveType&quot;).value;</p>
+
+<p class=MsoNormal>      const startDate =
+document.getElementById(&quot;startDate&quot;).value;</p>
+
+<p class=MsoNormal>      const endDate =
+document.getElementById(&quot;endDate&quot;).value;</p>
+
+<p class=MsoNormal>      const reason =
+document.getElementById(&quot;reason&quot;).value.trim();</p>
+
+<p class=MsoNormal>&nbsp;</p>
+
+<p class=MsoNormal>      const days = calcDays(startDate, endDate);</p>
+
+<p class=MsoNormal>      if (days &lt;= 0) {</p>
+
+<p class=MsoNormal>        msgEl.innerHTML = `&lt;div class=&quot;alert
+alert-error&quot;&gt;End date must be on or after start date.&lt;/div&gt;`;</p>
+
+<p class=MsoNormal>        return;</p>
+
+<p class=MsoNormal>      }</p>
+
+<p class=MsoNormal>&nbsp;</p>
+
+<p class=MsoNormal>      const available = leaveType === &quot;Casual
+Leave&quot; ? emp.casualLeft : emp.sickLeft;</p>
+
+<p class=MsoNormal>      if (days &gt; available) {</p>
+
+<p class=MsoNormal>        msgEl.innerHTML = `&lt;div class=&quot;alert
+alert-error&quot;&gt;Insufficient ${leaveType} balance (${available} day(s)
+remaining).&lt;/div&gt;`;</p>
+
+<p class=MsoNormal>        return;</p>
+
+<p class=MsoNormal>      }</p>
+
+<p class=MsoNormal>&nbsp;</p>
+
+<p class=MsoNormal>      emp.department = department;</p>
+
+<p class=MsoNormal>      state.requests.unshift({</p>
+
+<p class=MsoNormal>        id: &quot;req_&quot; + Date.now(),</p>
+
+<p class=MsoNormal>        employeeId: emp.id,</p>
+
+<p class=MsoNormal>        employeeName: emp.name,</p>
+
+<p class=MsoNormal>        department,</p>
+
+<p class=MsoNormal>        leaveType,</p>
+
+<p class=MsoNormal>        startDate,</p>
+
+<p class=MsoNormal>        endDate,</p>
+
+<p class=MsoNormal>        days,</p>
+
+<p class=MsoNormal>        reason,</p>
+
+<p class=MsoNormal>        status: &quot;Pending&quot;</p>
+
+<p class=MsoNormal>      });</p>
+
+<p class=MsoNormal>&nbsp;</p>
+
+<p class=MsoNormal>      saveState();</p>
+
+<p class=MsoNormal>     
+document.getElementById(&quot;leaveForm&quot;).reset();</p>
+
+<p class=MsoNormal>      populateEmployeeSelect();</p>
+
+<p class=MsoNormal>      renderStaff();</p>
+
+<p class=MsoNormal>      msgEl.innerHTML = `&lt;div class=&quot;alert
+alert-success&quot;&gt;Leave application submitted for HR &amp;amp; Manager
+review.&lt;/div&gt;`;</p>
+
+<p class=MsoNormal>    }</p>
+
+<p class=MsoNormal>&nbsp;</p>
+
+<p class=MsoNormal>    function renderStaff() {</p>
+
+<p class=MsoNormal>      populateEmployeeSelect();</p>
+
+<p class=MsoNormal>      renderStaffBalance();</p>
+
+<p class=MsoNormal>&nbsp;</p>
+
+<p class=MsoNormal>      const tbody =
+document.getElementById(&quot;staffRequestsBody&quot;);</p>
+
+<p class=MsoNormal>      tbody.innerHTML = state.requests</p>
+
+<p class=MsoNormal>        .map(</p>
+
+<p class=MsoNormal>          (r) =&gt; `</p>
+
+<p class=MsoNormal>          &lt;tr&gt;</p>
+
+<p class=MsoNormal>            &lt;td&gt;${r.employeeName}&lt;/td&gt;</p>
+
+<p class=MsoNormal>            &lt;td&gt;${r.department}&lt;/td&gt;</p>
+
+<p class=MsoNormal>            &lt;td&gt;${r.leaveType}&lt;/td&gt;</p>
+
+<p class=MsoNormal>            &lt;td&gt;${r.startDate} to
+${r.endDate}&lt;/td&gt;</p>
+
+<p class=MsoNormal>            &lt;td&gt;${r.days}&lt;/td&gt;</p>
+
+<p class=MsoNormal>            &lt;td&gt;${r.reason}&lt;/td&gt;</p>
+
+<p class=MsoNormal>            &lt;td&gt;&lt;span class=&quot;badge
+badge-${r.status}&quot;&gt;${r.status}&lt;/span&gt;&lt;/td&gt;</p>
+
+<p class=MsoNormal>          &lt;/tr&gt;</p>
+
+<p class=MsoNormal>        `</p>
+
+<p class=MsoNormal>        )</p>
+
+<p class=MsoNormal>        .join(&quot;&quot;);</p>
+
+<p class=MsoNormal>    }</p>
+
+<p class=MsoNormal>&nbsp;</p>
+
+<p class=MsoNormal>    function decideLeave(requestId, decision) {</p>
+
+<p class=MsoNormal>      const msgEl =
+document.getElementById(&quot;mgmtMsg&quot;);</p>
+
+<p class=MsoNormal>      const req = state.requests.find((r) =&gt; r.id ===
+requestId);</p>
+
+<p class=MsoNormal>      if (!req || req.status !== &quot;Pending&quot;)
+return;</p>
+
+<p class=MsoNormal>&nbsp;</p>
+
+<p class=MsoNormal>      const emp = state.employees.find((e) =&gt; e.id ===
+req.employeeId);</p>
+
+<p class=MsoNormal>      if (decision === &quot;Approved&quot; &amp;&amp; emp)
+{</p>
+
+<p class=MsoNormal>        if (req.leaveType === &quot;Casual Leave&quot;) {</p>
+
+<p class=MsoNormal>          if (emp.casualLeft &lt; req.days) {</p>
+
+<p class=MsoNormal>            msgEl.innerHTML = `&lt;div class=&quot;alert
+alert-error&quot;&gt;Cannot approve: ${emp.name} only has ${emp.casualLeft}
+Casual Leave day(s) left.&lt;/div&gt;`;</p>
+
+<p class=MsoNormal>            return;</p>
+
+<p class=MsoNormal>          }</p>
+
+<p class=MsoNormal>          emp.casualLeft -= req.days;</p>
+
+<p class=MsoNormal>        } else {</p>
+
+<p class=MsoNormal>          if (emp.sickLeft &lt; req.days) {</p>
+
+<p class=MsoNormal>            msgEl.innerHTML = `&lt;div class=&quot;alert
+alert-error&quot;&gt;Cannot approve: ${emp.name} only has ${emp.sickLeft} Sick
+Leave day(s) left.&lt;/div&gt;`;</p>
+
+<p class=MsoNormal>            return;</p>
+
+<p class=MsoNormal>          }</p>
+
+<p class=MsoNormal>          emp.sickLeft -= req.days;</p>
+
+<p class=MsoNormal>        }</p>
+
+<p class=MsoNormal>      }</p>
+
+<p class=MsoNormal>&nbsp;</p>
+
+<p class=MsoNormal>      req.status = decision;</p>
+
+<p class=MsoNormal>      saveState();</p>
+
+<p class=MsoNormal>      renderManagement();</p>
+
+<p class=MsoNormal>      msgEl.innerHTML = `&lt;div class=&quot;alert
+alert-success&quot;&gt;Request for ${req.employeeName} marked as
+&lt;strong&gt;${decision}&lt;/strong&gt; by
+${state.unlockedRole}.&lt;/div&gt;`;</p>
+
+<p class=MsoNormal>    }</p>
+
+<p class=MsoNormal>&nbsp;</p>
+
+<p class=MsoNormal>    function renderManagement() {</p>
+
+<p class=MsoNormal>      if (!state.unlockedRole) return;</p>
+
+<p class=MsoNormal>     
+document.getElementById(&quot;activeRoleBadge&quot;).textContent = `Signed in
+as ${state.unlockedRole}`;</p>
+
+<p class=MsoNormal>&nbsp;</p>
+
+<p class=MsoNormal>      const deptFilter =
+document.getElementById(&quot;filterDept&quot;).value;</p>
+
+<p class=MsoNormal>&nbsp;</p>
+
+<p class=MsoNormal>      const filteredEmployees = state.employees.filter(</p>
+
+<p class=MsoNormal>        (emp) =&gt; deptFilter === &quot;ALL&quot; ||
+emp.department === deptFilter</p>
+
+<p class=MsoNormal>      );</p>
+
+<p class=MsoNormal>&nbsp;</p>
+
+<p class=MsoNormal>      const totalMonthTaken = filteredEmployees.reduce(</p>
+
+<p class=MsoNormal>        (sum, emp) =&gt; sum +
+getCurrentMonthTakenDays(emp.id),</p>
+
+<p class=MsoNormal>        0</p>
+
+<p class=MsoNormal>      );</p>
+
+<p class=MsoNormal>      const pendingCount = state.requests.filter(</p>
+
+<p class=MsoNormal>        (r) =&gt; r.status === &quot;Pending&quot;
+&amp;&amp; (deptFilter === &quot;ALL&quot; || r.department === deptFilter)</p>
+
+<p class=MsoNormal>      ).length;</p>
+
+<p class=MsoNormal>      const approvedCount = state.requests.filter(</p>
+
+<p class=MsoNormal>        (r) =&gt; r.status === &quot;Approved&quot;
+&amp;&amp; (deptFilter === &quot;ALL&quot; || r.department === deptFilter)</p>
+
+<p class=MsoNormal>      ).length;</p>
+
+<p class=MsoNormal>&nbsp;</p>
+
+<p class=MsoNormal>     
+document.getElementById(&quot;mgmtStats&quot;).innerHTML = `</p>
+
+<p class=MsoNormal>        &lt;div class=&quot;stat-box&quot;&gt;</p>
+
+<p class=MsoNormal>          &lt;div class=&quot;stat-label&quot;&gt;Current
+Month Leave Taken&lt;/div&gt;</p>
+
+<p class=MsoNormal>          &lt;div
+class=&quot;stat-value&quot;&gt;${totalMonthTaken} day(s)&lt;/div&gt;</p>
+
+<p class=MsoNormal>        &lt;/div&gt;</p>
+
+<p class=MsoNormal>        &lt;div class=&quot;stat-box&quot;&gt;</p>
+
+<p class=MsoNormal>          &lt;div class=&quot;stat-label&quot;&gt;Pending
+Requests&lt;/div&gt;</p>
+
+<p class=MsoNormal>          &lt;div
+class=&quot;stat-value&quot;&gt;${pendingCount}&lt;/div&gt;</p>
+
+<p class=MsoNormal>        &lt;/div&gt;</p>
+
+<p class=MsoNormal>        &lt;div class=&quot;stat-box&quot;&gt;</p>
+
+<p class=MsoNormal>          &lt;div class=&quot;stat-label&quot;&gt;Approved
+Requests&lt;/div&gt;</p>
+
+<p class=MsoNormal>          &lt;div
+class=&quot;stat-value&quot;&gt;${approvedCount}&lt;/div&gt;</p>
+
+<p class=MsoNormal>        &lt;/div&gt;</p>
+
+<p class=MsoNormal>      `;</p>
+
+<p class=MsoNormal>&nbsp;</p>
+
+<p class=MsoNormal>     
+document.getElementById(&quot;employeeSummaryBody&quot;).innerHTML =
+filteredEmployees</p>
+
+<p class=MsoNormal>        .map((emp) =&gt; {</p>
+
+<p class=MsoNormal>          const monthDays =
+getCurrentMonthTakenDays(emp.id);</p>
+
+<p class=MsoNormal>          const isEditing = editingEmployeeId === emp.id;</p>
+
+<p class=MsoNormal>&nbsp;</p>
+
+<p class=MsoNormal>          if (isEditing) {</p>
+
+<p class=MsoNormal>            return `</p>
+
+<p class=MsoNormal>              &lt;tr&gt;</p>
+
+<p class=MsoNormal>                &lt;td&gt;${emp.name}&lt;/td&gt;</p>
+
+<p class=MsoNormal>                &lt;td&gt;${emp.department}&lt;/td&gt;</p>
+
+<p class=MsoNormal>                &lt;td&gt;&lt;input type=&quot;number&quot;
+id=&quot;editCasual_${emp.id}&quot; class=&quot;mini-input&quot;
+min=&quot;0&quot; max=&quot;4&quot; value=&quot;${emp.casualLeft}&quot; /&gt; /
+4&lt;/td&gt;</p>
+
+<p class=MsoNormal>                &lt;td&gt;&lt;input type=&quot;number&quot;
+id=&quot;editSick_${emp.id}&quot; class=&quot;mini-input&quot;
+min=&quot;0&quot; max=&quot;2&quot; value=&quot;${emp.sickLeft}&quot; /&gt; /
+2&lt;/td&gt;</p>
+
+<p class=MsoNormal>                &lt;td&gt;&lt;strong&gt;${monthDays}
+day(s)&lt;/strong&gt;&lt;/td&gt;</p>
+
+<p class=MsoNormal>                &lt;td&gt;</p>
+
+<p class=MsoNormal>                  &lt;div class=&quot;action-group&quot;&gt;</p>
+
+<p class=MsoNormal>                    &lt;button class=&quot;btn
+btn-approve&quot;
+onclick=&quot;saveEmployeeBalance('${emp.id}')&quot;&gt;Save&lt;/button&gt;</p>
+
+<p class=MsoNormal>                    &lt;button class=&quot;btn btn-secondary
+btn-sm&quot; onclick=&quot;cancelEditBalance()&quot;&gt;Cancel&lt;/button&gt;</p>
+
+<p class=MsoNormal>                  &lt;/div&gt;</p>
+
+<p class=MsoNormal>                &lt;/td&gt;</p>
+
+<p class=MsoNormal>              &lt;/tr&gt;</p>
+
+<p class=MsoNormal>            `;</p>
+
+<p class=MsoNormal>          }</p>
+
+<p class=MsoNormal>&nbsp;</p>
+
+<p class=MsoNormal>          return `</p>
+
+<p class=MsoNormal>            &lt;tr&gt;</p>
+
+<p class=MsoNormal>              &lt;td&gt;${emp.name}&lt;/td&gt;</p>
+
+<p class=MsoNormal>              &lt;td&gt;${emp.department}&lt;/td&gt;</p>
+
+<p class=MsoNormal>              &lt;td&gt;${emp.casualLeft} / 4&lt;/td&gt;</p>
+
+<p class=MsoNormal>              &lt;td&gt;${emp.sickLeft} / 2&lt;/td&gt;</p>
+
+<p class=MsoNormal>              &lt;td&gt;&lt;strong&gt;${monthDays}
+day(s)&lt;/strong&gt;&lt;/td&gt;</p>
+
+<p class=MsoNormal>              &lt;td&gt;</p>
+
+<p class=MsoNormal>                &lt;button class=&quot;btn btn-secondary
+btn-sm&quot; onclick=&quot;startEditBalance('${emp.id}')&quot;&gt;Edit
+Balance&lt;/button&gt;</p>
+
+<p class=MsoNormal>              &lt;/td&gt;</p>
+
+<p class=MsoNormal>            &lt;/tr&gt;</p>
+
+<p class=MsoNormal>          `;</p>
+
+<p class=MsoNormal>        })</p>
+
+<p class=MsoNormal>        .join(&quot;&quot;);</p>
+
+<p class=MsoNormal>&nbsp;</p>
+
+<p class=MsoNormal>      const filteredRequests = getFilteredRequests();</p>
+
+<p class=MsoNormal>&nbsp;</p>
+
+<p class=MsoNormal>     
+document.getElementById(&quot;mgmtRequestsBody&quot;).innerHTML =
+filteredRequests</p>
+
+<p class=MsoNormal>        .map((r) =&gt; {</p>
+
+<p class=MsoNormal>          const actions =</p>
+
+<p class=MsoNormal>            r.status === &quot;Pending&quot;</p>
+
+<p class=MsoNormal>              ? `&lt;div class=&quot;action-group&quot;&gt;</p>
+
+<p class=MsoNormal>                   &lt;button class=&quot;btn
+btn-approve&quot; onclick=&quot;decideLeave('${r.id}',
+'Approved')&quot;&gt;Approve&lt;/button&gt;</p>
+
+<p class=MsoNormal>                   &lt;button class=&quot;btn
+btn-reject&quot; onclick=&quot;decideLeave('${r.id}',
+'Rejected')&quot;&gt;Reject&lt;/button&gt;</p>
+
+<p class=MsoNormal>                 &lt;/div&gt;`</p>
+
+<p class=MsoNormal>              : `&lt;span
+class=&quot;hint&quot;&gt;Processed&lt;/span&gt;`;</p>
+
+<p class=MsoNormal>          return `</p>
+
+<p class=MsoNormal>            &lt;tr&gt;</p>
+
+<p class=MsoNormal>              &lt;td&gt;${r.employeeName}&lt;/td&gt;</p>
+
+<p class=MsoNormal>              &lt;td&gt;${r.department}&lt;/td&gt;</p>
+
+<p class=MsoNormal>              &lt;td&gt;${r.leaveType}&lt;/td&gt;</p>
+
+<p class=MsoNormal>              &lt;td&gt;${r.startDate} to
+${r.endDate}&lt;/td&gt;</p>
+
+<p class=MsoNormal>              &lt;td&gt;${r.days}&lt;/td&gt;</p>
+
+<p class=MsoNormal>              &lt;td&gt;${r.reason}&lt;/td&gt;</p>
+
+<p class=MsoNormal>              &lt;td&gt;&lt;span class=&quot;badge
+badge-${r.status}&quot;&gt;${r.status}&lt;/span&gt;&lt;/td&gt;</p>
+
+<p class=MsoNormal>              &lt;td&gt;${actions}&lt;/td&gt;</p>
+
+<p class=MsoNormal>            &lt;/tr&gt;</p>
+
+<p class=MsoNormal>          `;</p>
+
+<p class=MsoNormal>        })</p>
+
+<p class=MsoNormal>        .join(&quot;&quot;);</p>
+
+<p class=MsoNormal>    }</p>
+
+<p class=MsoNormal>&nbsp;</p>
+
+<p class=MsoNormal>    // Initialize</p>
+
+<p class=MsoNormal>    updateLockIcon();</p>
+
+<p class=MsoNormal>    renderStaff();</p>
+
+<p class=MsoNormal>  &lt;/script&gt;</p>
+
+<p class=MsoNormal>&lt;/body&gt;</p>
+
+<p class=MsoNormal>&lt;/html&gt;</p>
+
+</div>
+
+</body>
+
+</html>
